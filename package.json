@@ -1,0 +1,13 @@
+{
+  "name": "tawagta",
+  "version": "1.0.0",
+  "description": "TawagTa — OAuth 2.0 Authentication & WebRTC Video Calling with BSL v1.3.4",
+  "main": "app.bzg",
+  "scripts": {
+    "start": "bonezegei app.bzg"
+  },
+  "dependencies": {
+    "http": "^1.0.0"
+  },
+  "license": "MIT"
+}

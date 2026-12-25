@@ -1,0 +1,15 @@
+# Sensitive credentials and OAuth secrets
+config.bzg
+
+# Local SSL/TLS certificates and private keys
+cert/
+*.pem
+*.key
+
+# Installed BSL native packages
+lib/
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/

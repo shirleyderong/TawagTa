@@ -241,8 +241,6 @@ Open https://localhost
 
 ## 5. Application Screenshots
 
-> Place your captured screenshots in the `screenshots/` folder using the filenames below so they render directly on GitHub:
-
 ### 1. Redesigned Login Screen (`#login`)
 ![Redesigned Login Screen](screenshots/login.png)
 

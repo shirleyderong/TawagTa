@@ -241,7 +241,7 @@ Open https://localhost
 
 ## 5. Application Screenshots
 
-### 1. Redesigned Login Screen (`#login`)
+### 1. Login Screen (`#login`)
 ![Redesigned Login Screen](screenshots/login.png)
 
 ### 2. Authenticated Session via Google OAuth 2.0

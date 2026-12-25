@@ -34,11 +34,10 @@ flowchart LR
 
 | Member Name | GitHub Username | Specific Contributions |
 | :--- | :--- | :--- |
-| Shirley Mae Derong | `@shirleyderong` | Repository initialization, `.gitignore` & secret management, Google/GitHub OAuth setup, backend static routing & system integration |
-| Teammate 2 | `@teammate2_username` | Login interface (`#login`) redesign, OAuth sign-in buttons, session loader (`#session-status`) & error alert (`#error`) states |
-| Teammate 3 | `@teammate3_username` | Responsive 1–8 participant video grid (`#videos`), camera-off avatar fallbacks & active-speaker audio indicator |
-| Teammate 4 | `@teammate4_username` | Docked call control bar (`#join`, `#leave`, `#video-toggle`, `#audio-toggle`) & live media-mute state synchronization |
-| Teammate 5 | `@teammate5_username` | Real-time chat panel (`#chat-log`, `#chat-form`), message bubbles, responsive drawer, `README.md` report & demo recording |
+| Shirley Mae Derong | `@shirleyderong` | Repository initialization, `.gitignore` & secret management, Google/GitHub OAuth setup, backend static routing & system integration, Real-time chat panel (`#chat-log`, `#chat-form`), message bubbles, responsive drawer, `README.md` report & demo recording |
+| Teammate 2 | `@christianabao` | Login interface (`#login`) redesign, OAuth sign-in buttons, session loader (`#session-status`) & error alert (`#error`) states |
+| Teammate 3 | `@kcabirin` | Responsive 1–8 participant video grid (`#videos`), camera-off avatar fallbacks & active-speaker audio indicator |
+| Teammate 4 | `@manuelmabalod` | Docked call control bar (`#join`, `#leave`, `#video-toggle`, `#audio-toggle`) & live media-mute state synchronization |
 
 ---
 
@@ -239,18 +238,6 @@ Open https://localhost
 ```
 
 ---
-
-## 5. Application Screenshots
-
-> Place your captured screenshots in the `screenshots/` folder using the filenames below so they render directly on GitHub:
-
-### 1. Redesigned Login Screen (`#login`)
-![Redesigned Login Screen](screenshots/login.png)
-
-### 2. Authenticated Session via Google OAuth 2.0
-![Google OAuth Session](screenshots/google-auth.png)
-
-### 3. Authenticated Session via GitHub OAuth
 ![GitHub OAuth Session](screenshots/github-auth.png)
 
 ### 4. Active Multi-User WebRTC Video Call & Real-Time Chat

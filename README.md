@@ -238,6 +238,18 @@ Open https://localhost
 ```
 
 ---
+
+## 5. Application Screenshots
+
+> Place your captured screenshots in the `screenshots/` folder using the filenames below so they render directly on GitHub:
+
+### 1. Redesigned Login Screen (`#login`)
+![Redesigned Login Screen](screenshots/login.png)
+
+### 2. Authenticated Session via Google OAuth 2.0
+![Google OAuth Session](screenshots/google-auth.png)
+
+### 3. Authenticated Session via GitHub OAuth
 ![GitHub OAuth Session](screenshots/github-auth.png)
 
 ### 4. Active Multi-User WebRTC Video Call & Real-Time Chat

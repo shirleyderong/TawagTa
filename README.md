@@ -35,9 +35,9 @@ flowchart LR
 | Member Name | GitHub Username | Specific Contributions |
 | :--- | :--- | :--- |
 | Shirley Mae Derong | `@shirleyderong` | Repository initialization, `.gitignore` & secret management, Google/GitHub OAuth setup, backend static routing & system integration, Real-time chat panel (`#chat-log`, `#chat-form`), message bubbles, responsive drawer, `README.md` report & demo recording |
-| Teammate 2 | `@christianabao` | Login interface (`#login`) redesign, OAuth sign-in buttons, session loader (`#session-status`) & error alert (`#error`) states |
-| Teammate 3 | `@kcabirin` | Responsive 1–8 participant video grid (`#videos`), camera-off avatar fallbacks & active-speaker audio indicator |
-| Teammate 4 | `@manuelmabalod` | Docked call control bar (`#join`, `#leave`, `#video-toggle`, `#audio-toggle`) & live media-mute state synchronization |
+| Christian Abao | `@notchannie` | Login interface (`#login`) redesign, OAuth sign-in buttons, session loader (`#session-status`) & error alert (`#error`) states |
+| KC Jane Abirin | `@kcaabirin` | Responsive 1–8 participant video grid (`#videos`), camera-off avatar fallbacks & active-speaker audio indicator |
+| Manuel John R. Mabalod | `@Manuel-JM` | Docked call control bar (`#join`, `#leave`, `#video-toggle`, `#audio-toggle`) & live media-mute state synchronization |
 
 ---
 

@@ -129,8 +129,10 @@ The frontend was redesigned from the starter single-file layout into a clean, mo
 ```text
 BSL_OAuth_and_WebRTC/
 ├── app.bzg               # BSL v1.3.4 HTTPS, OAuth 2.0 & WebSocket signaling server
-├── config.example.bzg    # Committed template with safe placeholder values
+├── config.example.bzg    # Sample config: copy to config.bzg and add your own credentials
 ├── package.json          # BSL project manifest & http dependency
+├── README.md             # Project overview and documentation
+├── LICENSE               # MIT license
 ├── .gitignore            # Excludes config.bzg, cert/, *.pem, *.key, and lib/
 ├── .gitattributes        # Linguist syntax highlighting override for *.bzg
 └── public/
